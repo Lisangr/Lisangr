@@ -50,8 +50,9 @@
 ### Избранные проекты
 
 * [**tg-gchat-support-gateway**](https://github.com/Lisangr/tg-gchat-support-gateway) — Outbound-only шлюз Telegram ↔ Google Chat (Zero-Ingress, GCP Pub/Sub Pull, Terraform IaC, Prometheus-метрики, JSON-логи, Trivy/Hadolint CI и GHCR CD).
+* [**multiregion-demo**](https://github.com/Lisangr/multiregion-demo) — PoC мультирегиональной e-commerce инфраструктуры под единым доменом (RU/INT, Nginx Edge-маршрутизация, физическая изоляция MySQL, идемпотентность платежных вебхуков, интеграционные Docker Compose тесты в GitHub Actions, GitLab CI и Ansible с динамическим inventory).
 * [**github-ai-pr-reviewer**](https://github.com/Lisangr/github-ai-pr-reviewer) — автоматический SAST-ревьюер Pull Requests на базе GitHub Actions и Gemini AI по Markdown-базе правил безопасности.
 * [**Multi-Tenant-agency-gitops**](https://github.com/Lisangr/Multi-Tenant-agency-gitops) — GitOps-инфраструктура (Caddy, n8n, pgvector, Xray Reality-мосты, шифрованные S3-бэкапы).
 * [**python-devops-cicd-template**](https://github.com/Lisangr/python-devops-cicd-template) & [**hardened-nginx-python-template**](https://github.com/Lisangr/hardened-nginx-python-template) — эталонные шаблоны контейнеризации, smoke-тестов и CI/CD.
 
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Lisangr&layout=compact&theme=dark&hide=c%23)](https://github.com/Lisangr)
+[![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=Lisangr&layout=compact&theme=dark&hide=c%23)](https://github.com/Lisangr)
