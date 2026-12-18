@@ -49,6 +49,8 @@
 
 ### Избранные проекты
 
+* [**ai-wiki-rag-service**](https://github.com/Lisangr/ai-wiki-rag-service) — интеллектуальный RAG-сервис для работы с базами знаний, обеспечивающий глубокий контекстный поиск и ответы на основе документации.
+* [**chatops-jira-bridge**](https://github.com/Lisangr/chatops-jira-bridge) — инструмент для интеграции чат-платформ с Jira, позволяющий управлять задачами прямо из мессенджера (ускорение реакций, прозрачность статусов).
 * [**tg-gchat-support-gateway**](https://github.com/Lisangr/tg-gchat-support-gateway) — Outbound-only шлюз Telegram ↔ Google Chat (Zero-Ingress, GCP Pub/Sub Pull, Terraform IaC, Prometheus-метрики, JSON-логи, Trivy/Hadolint CI и GHCR CD).
 * [**multiregion-demo**](https://github.com/Lisangr/multiregion-demo) — PoC мультирегиональной e-commerce инфраструктуры под единым доменом (RU/INT, Nginx Edge-маршрутизация, физическая изоляция MySQL, идемпотентность платежных вебхуков, интеграционные Docker Compose тесты в GitHub Actions, GitLab CI и Ansible с динамическим inventory).
 * [**github-ai-pr-reviewer**](https://github.com/Lisangr/github-ai-pr-reviewer) — автоматический SAST-ревьюер Pull Requests на базе GitHub Actions и Gemini AI по Markdown-базе правил безопасности.
